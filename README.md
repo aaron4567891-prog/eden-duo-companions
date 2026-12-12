@@ -1402,7 +1402,7 @@ An explorer's journal on the second screen. It reads the running game and never 
 - **Your bag.** Read from your save, duplicates merged into counts. Tap an item for what it does and which dungeons drop it.
 - **Wonder Mail.** All 74 Wonder Mails with their name, reward icons and code, ready to type in at the counter. Filter by what is left to claim.
 - **From your game files.** The package ships no game pictures, text or data. Portraits, item and mail icons, backdrops, the menu font, names, descriptions, mail titles, codes and rewards are read from your own game at run time.
-- **Limits.** English text only. Game version 1.0.0 only; on any other version every page says "Needs Rescue Team DX 1.0.0". Recruited Pokémon can follow your game or be ticked by hand (a setting); claimed Wonder Mail is ticked by hand, because the game's own record of used codes is not read. Tested on Eden Duo and Peanuts Native on an AYN Thor.
+- **Limits.** English text only. Game versions 1.0.0 to 1.0.2; on any other version every page says "Needs Rescue Team DX 1.0.0 to 1.0.2". Recruited Pokémon can follow your game or be ticked by hand (a setting); claimed Wonder Mail is ticked by hand, because the game's own record of used codes is not read. Tested on Eden Duo and Peanuts Native on an AYN Thor.
 
 Requires Eden Duo 1.1.0 or newer (runtime 18), or Peanuts Native.
 

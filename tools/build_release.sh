@@ -305,12 +305,13 @@ if want dsts; then
     --build-id 135C83CDEA06AEC2
 fi
 if want rtdx; then
-  # Game 1.0.0: Eden Duo build 9DDA1EFEEF70DE46... and Peanuts Native build CA19D0695861144B... in one package
+  # Game 1.0.0 to 1.0.2: builds CA19D0695861144B..., 9DDA1EFEEF70DE46... and 3AB632DEE82D5944... in one package
   # (one module, the build id picks the pins); other builds are refused and the pages say so.
   pkg ExplorersJournal ExplorersJournal "${RTDX_VERSION:-1.0.0}" --min-runtime 18 \
     --module "linux-x86_64=$RTDX_LINUX_SO" --module "android-arm64-v8a=$RTDX_ANDROID_SO" \
     --build-id 9DDA1EFEEF70DE46821AEA8429CA22CF00000000000000000000000000000000 \
-    --build-id CA19D0695861144B8A0FD0C438264A7600000000000000000000000000000000
+    --build-id CA19D0695861144B8A0FD0C438264A7600000000000000000000000000000000 \
+    --build-id 3AB632DEE82D59448599B2291F30994A00000000000000000000000000000000
 fi
 if want mlb; then
   # Game version 1.0.1 (main build BF0607AC795B593A...); other builds are refused and the page says so. The load plan
